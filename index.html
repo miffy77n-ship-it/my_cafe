@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="동네 카페 모카포트의 분위기와 메뉴, 위치를 소개하는 원페이지 홈페이지입니다."
+    />
+    <title>모카포트 | 동네 골목의 따뜻한 카페</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              coffee: {
+                brown: "#7A4E2D",
+                espresso: "#2B1D16",
+                gray: "#7B7068",
+                cream: "#FAF7F2",
+                ivory: "#FFFDF9",
+                line: "#E6D8C8",
+              },
+            },
+            fontFamily: {
+              serif: ['"Noto Serif KR"', '"Noto Sans KR"', "serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-coffee-cream font-serif text-coffee-espresso antialiased">
+    <!-- 상단 이동을 돕는 스티키 헤더입니다. -->
+    <header class="sticky top-0 z-50 border-b border-coffee-line/80 bg-coffee-ivory/90 backdrop-blur">
+      <nav class="mx-auto flex max-w-[1180px] items-center justify-between px-6 py-4 sm:px-10">
+        <a href="#home" class="text-lg font-semibold tracking-[0.14em] text-coffee-brown">MOKAPOT</a>
+        <div class="flex items-center gap-4 text-sm text-coffee-gray sm:gap-8">
+          <a class="transition hover:text-coffee-brown" href="#menu">메뉴</a>
+          <a class="transition hover:text-coffee-brown" href="#location">위치</a>
+          <a class="transition hover:text-coffee-brown" href="#instagram">인스타그램</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        id="home"
+        class="relative -mt-[73px] flex min-h-[760px] items-center bg-cover bg-center pt-[73px]"
+        style="background-image: linear-gradient(rgba(30,20,12,0.52), rgba(30,20,12,0.52)), url('./images/히어로 섹션 이미지.jpeg')"
+      >
+        <div class="mx-auto w-full max-w-[1180px] px-6 py-24 sm:px-10">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold tracking-[0.24em] text-white/75">CAFE MOKAPOT</p>
+            <h1 class="mt-6 text-5xl font-medium leading-tight text-white sm:text-7xl">모카포트</h1>
+            <p class="mt-8 text-base leading-8 text-white/85 sm:text-[21px] sm:leading-10">
+              동네 골목, 커피 한 잔의 여유<br />
+              당신의 일상에 따뜻한 쉼표가 되겠습니다.
+            </p>
+          </div>
+        </div>
+        <a
+          href="#menu"
+          aria-label="메뉴 섹션으로 이동"
+          class="absolute bottom-8 left-1/2 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border border-white/50 text-xl text-white/85"
+        >
+          ↓
+        </a>
+      </section>
+
+      <section id="menu" class="bg-coffee-ivory px-6 py-20 sm:px-10 sm:py-24">
+        <div class="mx-auto max-w-[1180px]">
+          <div class="mb-14 text-center">
+            <p class="text-sm font-semibold tracking-[0.18em] text-coffee-brown">MENU</p>
+            <h2 class="mt-4 text-3xl font-medium sm:text-4xl">오늘의 추천 메뉴</h2>
+            <span class="mx-auto mt-5 block h-px w-12 bg-coffee-brown"></span>
+          </div>
+          <div class="grid gap-9 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="text-center">
+              <img class="aspect-[1/1.18] w-full rounded-md object-cover" src="./images/카페라떼.jpeg" alt="카페 라떼" />
+              <h3 class="mt-6 text-xl font-semibold text-coffee-brown">카페 라떼</h3>
+              <p class="mt-3 text-sm leading-7 text-coffee-gray">고소한 우유와 에스프레소의 조화</p>
+            </article>
+            <article class="text-center">
+              <img class="aspect-[1/1.18] w-full rounded-md object-cover" src="./images/아메리카노.jpeg" alt="아메리카노" />
+              <h3 class="mt-6 text-xl font-semibold text-coffee-brown">아메리카노</h3>
+              <p class="mt-3 text-sm leading-7 text-coffee-gray">깔끔하고 깊은 풍미의 한 잔</p>
+            </article>
+            <article class="text-center">
+              <img class="aspect-[1/1.18] w-full rounded-md object-cover" src="./images/딸기케이크.jpeg" alt="딸기 케이크" />
+              <h3 class="mt-6 text-xl font-semibold text-coffee-brown">딸기 케이크</h3>
+              <p class="mt-3 text-sm leading-7 text-coffee-gray">신선한 딸기와 부드러운 생크림</p>
+            </article>
+            <article class="text-center">
+              <img class="aspect-[1/1.18] w-full rounded-md object-cover" src="./images/스콘.jpeg" alt="베리 스콘" />
+              <h3 class="mt-6 text-xl font-semibold text-coffee-brown">베리 스콘</h3>
+              <p class="mt-3 text-sm leading-7 text-coffee-gray">겉은 바삭, 속은 촉촉한 스콘</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="location" class="border-y border-coffee-line bg-coffee-ivory px-6 py-20 sm:px-10 sm:py-24">
+        <div class="mx-auto grid max-w-[1180px] gap-12 lg:grid-cols-[0.9fr_1.6fr] lg:gap-20">
+          <div>
+            <p class="text-sm font-semibold tracking-[0.18em] text-coffee-brown">INFORMATION</p>
+            <h2 class="mt-4 text-3xl font-medium sm:text-4xl">영업시간</h2>
+            <span class="mt-5 block h-px w-12 bg-coffee-brown"></span>
+            <div class="mt-10 rounded-lg bg-coffee-cream p-8 shadow-[0_18px_40px_rgba(72,47,29,0.06)]">
+              <p class="text-lg font-medium">매일 10:00 - 21:00</p>
+              <p class="mt-4 text-sm leading-7 text-coffee-gray">언제든 편하게 찾아주세요.</p>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm font-semibold tracking-[0.18em] text-coffee-brown">LOCATION</p>
+            <h2 class="mt-4 text-3xl font-medium sm:text-4xl">위치</h2>
+            <span class="mt-5 block h-px w-12 bg-coffee-brown"></span>
+            <p class="mt-8 leading-8 text-coffee-gray">
+              모카포트<br />
+              동교로 23길 45
+            </p>
+            <img class="mt-8 w-full rounded-lg object-cover" src="./images/지도.jpg" alt="모카포트 위치 지도" />
+            <a
+              href="https://map.naver.com/"
+              target="_blank"
+              rel="noreferrer"
+              class="mt-6 inline-flex rounded-full bg-coffee-brown px-10 py-4 text-sm font-semibold text-white transition hover:bg-[#5F3A20]"
+            >
+              지도 보기
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="instagram" class="bg-gradient-to-b from-coffee-ivory to-[#F4E9DA] px-6 py-20 sm:px-10 sm:py-24">
+        <div class="mx-auto grid max-w-[1180px] gap-12 lg:grid-cols-[0.8fr_1.4fr] lg:items-center lg:gap-16">
+          <div>
+            <p class="text-sm font-semibold tracking-[0.18em] text-coffee-brown">Instagram</p>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" class="mt-4 block text-3xl font-medium">
+              @mokapot.cafe
+            </a>
+            <p class="mt-6 leading-8 text-coffee-gray">일상 속 모카포트의 순간들을 만나보세요.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            <img class="aspect-square w-full rounded-lg object-cover" src="./images/히어로 섹션 이미지.jpeg" alt="모카포트 카페 내부" />
+            <img class="aspect-square w-full rounded-lg object-cover" src="./images/카페라떼.jpeg" alt="모카포트 라떼" />
+            <img class="aspect-square w-full rounded-lg object-cover" src="./images/딸기케이크.jpeg" alt="모카포트 딸기 케이크" />
+            <img class="aspect-square w-full rounded-lg object-cover" src="./images/스콘.jpeg" alt="모카포트 스콘" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-coffee-espresso px-6 py-10 text-white/75 sm:px-10">
+      <div class="mx-auto flex max-w-[1180px] flex-col gap-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p class="font-semibold tracking-[0.18em] text-white">MOKAPOT</p>
+        <p>© 2026 모카포트. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
